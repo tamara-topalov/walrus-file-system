@@ -1,0 +1,22 @@
+[package]
+name = "wfs"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+# Timing instrumentation for the thesis Evaluation chapter. Off by default:
+# with the feature disabled none of it compiles into the binary. Enable with
+# `cargo build --features timing`. See src/timing.rs for what it records and
+# how to remove it entirely.
+timing = []
+
+[dependencies]
+walrus_rs = "0.1"
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+clap = { version = "4", features = ["derive"] }
+anyhow = "1"
+toml = "0.8"
+blake3 = "1"
+notify = "6"

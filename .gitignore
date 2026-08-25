@@ -1,0 +1,7 @@
+/target
+test.txt
+/eval/results/
+/eval/figures/
+/eval/results_*.log
+/eval/archive_*
+/eval/EVALUATION.md
